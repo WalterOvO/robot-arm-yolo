@@ -1,0 +1,7 @@
+names:
+- object
+- '0'
+nc: 2
+path: C:\Users\13300\dataset
+train: images/train
+val: images/val
